@@ -1,0 +1,1 @@
+{"$schema":"https://railway.com/railway.schema.json","build":{"buildCommand":"pip install -r requirements.txt","builder":"NIXPACKS"},"deploy":{"restartPolicyMaxRetries":10,"restartPolicyType":"ON_FAILURE","startCommand":"python start_bridge.py"}}

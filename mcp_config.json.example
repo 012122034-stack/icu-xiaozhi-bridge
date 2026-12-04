@@ -1,0 +1,1 @@
+{"mcpServers":{"icu-waiting-room":{"headers":{"Authorization":"Bearer ISI_TOKEN_DI_RAILWAY_VARIABLES"},"type":"http","url":"https://icu-xiaozhi-mcp-production.up.railway.app/mcp"}}}
